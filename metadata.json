@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Mother’s Food Marketplace",
+  "description": "A multi-role food platform connecting home kitchens with users, featuring AI diet planning, delivery management, and quick-commerce essentials.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
